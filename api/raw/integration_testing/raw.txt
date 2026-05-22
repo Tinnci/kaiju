@@ -1,0 +1,27 @@
+package integration_testing // import "kaijuengine.com/integration_testing"
+
+
+FUNCTIONS
+
+func IntegrationTestBorderRadius(host *engine.Host)
+func IntegrationTestGridAutoColumns(host *engine.Host)
+func IntegrationTestGridAutoRows(host *engine.Host)
+func IntegrationTestGridColumn(host *engine.Host)
+func IntegrationTestGridRow(host *engine.Host)
+func IntegrationTestScreenshot(host *engine.Host)
+func IntegrationTestTextAlign(host *engine.Host)
+
+TYPES
+
+type IntegrationGame struct {
+	// Has unexported fields.
+}
+
+func IntegrationTestGame(testName string) (*IntegrationGame, error)
+
+func (IntegrationGame) ContentDatabase() (assets.Database, error)
+
+func (g *IntegrationGame) Launch(host *engine.Host)
+
+func (IntegrationGame) PluginRegistry() []reflect.Type
+
